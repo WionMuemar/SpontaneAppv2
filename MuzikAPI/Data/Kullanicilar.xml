@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KullaniciArsivi xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Kullanici>
+    <Ad />
+    <Email>admin@spontane.com</Email>
+    <Sifre>admin123</Sifre>
+    <Rol>Admin</Rol>
+    <Favoriler />
+  </Kullanici>
+  <Kullanici>
+    <Ad />
+    <Email>deneme123@gmail.com</Email>
+    <Sifre>123456</Sifre>
+    <Rol>User</Rol>
+    <Favoriler>
+      <SarkiAd>Oje</SarkiAd>
+      <SarkiAd>123456</SarkiAd>
+      <SarkiAd>Bu Akşam</SarkiAd>
+    </Favoriler>
+  </Kullanici>
+  <Kullanici>
+    <Ad>Wayne Rooney</Ad>
+    <Email>wynroney@gmail.com</Email>
+    <Sifre>123456</Sifre>
+    <Rol>User</Rol>
+    <Favoriler />
+  </Kullanici>
+</KullaniciArsivi>

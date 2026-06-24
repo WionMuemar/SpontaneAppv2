@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MuzikArsivi>
+  <Sanatçı id="S1" tur="Rock">
+    <Ad>Duman</Ad>
+    <Ulke>Türkiye</Ulke>
+	  <ResimUrl>https://i.pinimg.com/736x/5a/7c/25/5a7c2511d8f27bee8859e354b0f9da43.jpg</ResimUrl>
+    <Albumler>
+      <Album id="A1">
+        <Baslik>Belki Alışman Lazım</Baslik>
+        <Yil>2002</Yil>
+		  <ResimUrl>https://upload.wikimedia.org/wikipedia/tr/a/ad/Belki_Alisman_Lazim_Album_Kapagi.jpg</ResimUrl>
+        <Sarkilar>
+          <Sarki>Bu Akşam</Sarki>
+          <Sarki>Oje</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S2" tur="Rock">
+    <Ad>Mor ve Ötesi</Ad>
+    <Ulke>Türkiye</Ulke>
+    <Albumler>
+      <Album id="A2">
+        <Baslik>Dünya Yalan Söylüyor</Baslik>
+        <Yil>2004</Yil>
+        <Sarkilar>
+          <Sarki>Bir Derdim Var</Sarki>
+          <Sarki>Cambaz</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S3" tur="Rock">
+    <Ad>Queen</Ad>
+    <Ulke>İngiltere</Ulke>
+    <Albumler>
+      <Album id="A3">
+        <Baslik>A Night at the Opera</Baslik>
+        <Yil>1975</Yil>
+        <Sarkilar>
+          <Sarki>Bohemian Rhapsody</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S4" tur="Rock">
+    <Ad>Pink Floyd</Ad>
+    <Ulke>İngiltere</Ulke>
+    <Albumler>
+      <Album id="A4">
+        <Baslik>The Dark Side of the Moon</Baslik>
+        <Yil>1973</Yil>
+        <Sarkilar>
+          <Sarki>Time</Sarki>
+          <Sarki>Money</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S5" tur="Rock">
+    <Ad>Kurban</Ad>
+    <Ulke>Türkiye</Ulke>
+    <Albumler>
+      <Album id="A5">
+        <Baslik>Sert</Baslik>
+        <Yil>1999</Yil>
+        <Sarkilar>
+          <Sarki>Yalan</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S6" tur="Rock">
+    <Ad>The Rolling Stones</Ad>
+    <Ulke>İngiltere</Ulke>
+    <Albumler>
+      <Album id="A6">
+        <Baslik>Let It Bleed</Baslik>
+        <Yil>1969</Yil>
+        <Sarkilar>
+          <Sarki>Gimme Shelter</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S7" tur="Pop">
+    <Ad>Tarkan</Ad>
+    <Ulke>Türkiye</Ulke>
+    <Albumler>
+      <Album id="A7">
+        <Baslik>Karma</Baslik>
+        <Yil>2001</Yil>
+        <Sarkilar>
+          <Sarki>Kuzu Kuzu</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S8" tur="Pop">
+    <Ad>Michael Jackson</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A8">
+        <Baslik>Thriller</Baslik>
+        <Yil>1982</Yil>
+        <Sarkilar>
+          <Sarki>Beat It</Sarki>
+          <Sarki>Billie Jean</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S9" tur="Pop">
+    <Ad>Madonna</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A9">
+        <Baslik>Like a Prayer</Baslik>
+        <Yil>1989</Yil>
+        <Sarkilar>
+          <Sarki>Cherish</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S10" tur="Pop">
+    <Ad>Sertab Erener</Ad>
+    <Ulke>Türkiye</Ulke>
+    <Albumler>
+      <Album id="A10">
+        <Baslik>Turuncu</Baslik>
+        <Yil>2001</Yil>
+        <Sarkilar>
+          <Sarki>Kumsalda</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S11" tur="Pop">
+    <Ad>Abba</Ad>
+    <Ulke>İsveç</Ulke>
+    <Albumler>
+      <Album id="A11">
+        <Baslik>Arrival</Baslik>
+        <Yil>1976</Yil>
+        <Sarkilar>
+          <Sarki>Dancing Queen</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S12" tur="Pop">
+    <Ad>Sezen Aksu</Ad>
+    <Ulke>Türkiye</Ulke>
+    <Albumler>
+      <Album id="A12">
+        <Baslik>Gülümse</Baslik>
+        <Yil>1991</Yil>
+        <Sarkilar>
+          <Sarki>Hadi Bakalım</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S13" tur="Metal">
+    <Ad>Pentagram</Ad>
+    <Ulke>Türkiye</Ulke>
+    <Albumler>
+      <Album id="A13">
+        <Baslik>Anatolia</Baslik>
+        <Yil>1997</Yil>
+        <Sarkilar>
+          <Sarki>1000 in the East</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S14" tur="Metal">
+    <Ad>Metallica</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A14">
+        <Baslik>Master of Puppets</Baslik>
+        <Yil>1986</Yil>
+        <Sarkilar>
+          <Sarki>Battery</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S15" tur="Metal">
+    <Ad>Iron Maiden</Ad>
+    <Ulke>İngiltere</Ulke>
+    <Albumler>
+      <Album id="A15">
+        <Baslik>Powerslave</Baslik>
+        <Yil>1984</Yil>
+        <Sarkilar>
+          <Sarki>Aces High</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S16" tur="Metal">
+    <Ad>Black Sabbath</Ad>
+    <Ulke>İngiltere</Ulke>
+    <Albumler>
+      <Album id="A16">
+        <Baslik>Paranoid</Baslik>
+        <Yil>1970</Yil>
+        <Sarkilar>
+          <Sarki>War Pigs</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S17" tur="Metal">
+    <Ad>Megadeth</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A17">
+        <Baslik>Rust in Peace</Baslik>
+        <Yil>1990</Yil>
+        <Sarkilar>
+          <Sarki>Holy Wars</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S18" tur="Metal">
+    <Ad>Slayer</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A18">
+        <Baslik>Reign in Blood</Baslik>
+        <Yil>1986</Yil>
+        <Sarkilar>
+          <Sarki>Angel of Death</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S19" tur="Caz">
+    <Ad>Miles Davis</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A19">
+        <Baslik>Kind of Blue</Baslik>
+        <Yil>1959</Yil>
+        <Sarkilar>
+          <Sarki>So What</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S20" tur="Caz">
+    <Ad>John Coltrane</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A20">
+        <Baslik>A Love Supreme</Baslik>
+        <Yil>1965</Yil>
+        <Sarkilar>
+          <Sarki>Part 1: Acknowledgement</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S21" tur="Caz">
+    <Ad>Louis Armstrong</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A21">
+        <Baslik>Ella and Louis</Baslik>
+        <Yil>1956</Yil>
+        <Sarkilar>
+          <Sarki>Cheek to Cheek</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S22" tur="Caz">
+    <Ad>Kerem Görsev</Ad>
+    <Ulke>Türkiye</Ulke>
+    <Albumler>
+      <Album id="A22">
+        <Baslik>Emirgan</Baslik>
+        <Yil>2014</Yil>
+        <Sarkilar>
+          <Sarki>Emirgan</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S23" tur="Caz">
+    <Ad>Nina Simone</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A23">
+        <Baslik>Wild is the Wind</Baslik>
+        <Yil>1966</Yil>
+        <Sarkilar>
+          <Sarki>Four Women</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S24" tur="Caz">
+    <Ad>Duke Ellington</Ad>
+    <Ulke>ABD</Ulke>
+    <Albumler>
+      <Album id="A24">
+        <Baslik>Ellington at Newport</Baslik>
+        <Yil>1956</Yil>
+        <Sarkilar>
+          <Sarki>Diminuendo and Crescendo in Blue</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S25" tur="Klasik">
+    <Ad>Ludwig van Beethoven</Ad>
+    <Ulke>Almanya</Ulke>
+    <Albumler>
+      <Album id="A25">
+        <Baslik>Symphony No. 9</Baslik>
+        <Yil>1824</Yil>
+        <Sarkilar>
+          <Sarki>Ode to Joy</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S26" tur="Klasik">
+    <Ad>Wolfgang Amadeus Mozart</Ad>
+    <Ulke>Avusturya</Ulke>
+    <Albumler>
+      <Album id="A26">
+        <Baslik>Requiem</Baslik>
+        <Yil>1791</Yil>
+        <Sarkilar>
+          <Sarki>Lacrimosa</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S27" tur="Klasik">
+    <Ad>Johann Sebastian Bach</Ad>
+    <Ulke>Almanya</Ulke>
+    <Albumler>
+      <Album id="A27">
+        <Baslik>Brandenburg Concertos</Baslik>
+        <Yil>1721</Yil>
+        <Sarkilar>
+          <Sarki>Concerto No. 1</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S28" tur="Klasik">
+    <Ad>Fazıl Say</Ad>
+    <Ulke>Türkiye</Ulke>
+    <Albumler>
+      <Album id="A28">
+        <Baslik>Piyano Eserleri</Baslik>
+        <Yil>2000</Yil>
+        <Sarkilar>
+          <Sarki>Kara Toprak</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+  <Sanatçı id="S29" tur="Klasik">
+    <Ad>Frédéric Chopin</Ad>
+    <Ulke>Polonya</Ulke>
+    <Albumler>
+      <Album id="A29">
+        <Baslik>Nocturnes</Baslik>
+        <Yil>1843</Yil>
+        <Sarkilar>
+          <Sarki>Op. 9 No. 2</Sarki>
+        </Sarkilar>
+      </Album>
+    </Albumler>
+  </Sanatçı>
+</MuzikArsivi>

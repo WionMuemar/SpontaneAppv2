@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+	<xs:simpleType name="TurTipi">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Rock"/>
+			<xs:enumeration value="Pop"/>
+			<xs:enumeration value="Caz"/>
+			<xs:enumeration value="Metal"/>
+			<xs:enumeration value="Klasik"/>
+			<xs:enumeration value="Tavsiye"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:simpleType name="IDFormat">
+		<xs:restriction base="xs:string">
+			<xs:pattern value="[SA][0-9]{1,10}"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:simpleType name="YilFormat">
+		<xs:restriction base="xs:integer">
+			<xs:minInclusive value="1500"/>
+			<xs:maxInclusive value="2100"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:element name="MuzikArsivi">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="Sanatçı" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Ad" type="xs:string"/>
+							<xs:element name="Ulke" type="xs:string"/>
+							<xs:element name="ResimUrl" type="xs:string" minOccurs="0"/>
+							<xs:element name="Albumler">
+								<xs:complexType>
+									<xs:sequence>
+										<xs:element name="Album" maxOccurs="unbounded">
+											<xs:complexType>
+												<xs:sequence>
+													<xs:element name="Baslik" type="xs:string"/>
+													<xs:element name="Yil" type="YilFormat"/>
+													<xs:element name="ResimUrl" type="xs:string" minOccurs="0"/>
+													<xs:element name="Sarkilar">
+														<xs:complexType>
+															<xs:sequence>
+																<xs:element name="Sarki" maxOccurs="unbounded">
+																	<xs:complexType>
+																		<xs:simpleContent>
+																			<xs:extension base="xs:string">
+																				<xs:attribute name="sira" type="xs:integer" use="optional"/>
+																			</xs:extension>
+																		</xs:simpleContent>
+																	</xs:complexType>
+																</xs:element>
+															</xs:sequence>
+														</xs:complexType>
+													</xs:element>
+												</xs:sequence>
+												<xs:attribute name="id" type="IDFormat" use="required"/>
+											</xs:complexType>
+										</xs:element>
+									</xs:sequence>
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
+						<xs:attribute name="id" type="IDFormat" use="required"/>
+						<xs:attribute name="tur" type="TurTipi"/>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

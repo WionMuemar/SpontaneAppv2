@@ -1,0 +1,222 @@
+[
+  {
+    "ContainingType": "MuzikApi.Controllers.AuthController",
+    "Method": "FavoriGuncelle",
+    "RelativePath": "api/v1/Auth/favori",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "istek",
+        "Type": "MuzikApi.Models.FavoriIstegi",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/v1/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "istek",
+        "Type": "MuzikApi.Models.LoginIstegi",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/v1/Auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "istek",
+        "Type": "MuzikApi.Models.RegisterIstegi",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "GetirHepsi",
+    "RelativePath": "api/v1/Muzik",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "Ekle",
+    "RelativePath": "api/v1/Muzik",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "yeniSanatci",
+        "Type": "MuzikApi.Models.Sanatci",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "GetirById",
+    "RelativePath": "api/v1/Muzik/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "Guncelle",
+    "RelativePath": "api/v1/Muzik/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "alan",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "deger",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "Sil",
+    "RelativePath": "api/v1/Muzik/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "AlbumEkle",
+    "RelativePath": "api/v1/Muzik/{sanatciId}/albumler",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sanatciId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "yeniAlbum",
+        "Type": "MuzikApi.Models.Album",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "SarkiEkleDirect",
+    "RelativePath": "api/v1/Muzik/albumler/{albumId}/sarkilar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "albumId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "sarkiAdi",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "GetirGununOnerisi",
+    "RelativePath": "api/v1/Muzik/gunun-onerisi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "GetirHtmlRapor",
+    "RelativePath": "api/v1/Muzik/rapor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "GetirKullaniciRapor",
+    "RelativePath": "api/v1/Muzik/rapor/kullanici",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MuzikApi.Controllers.MuzikController",
+    "Method": "GetirXpath",
+    "RelativePath": "api/v1/Muzik/xpath",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sorgu",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
